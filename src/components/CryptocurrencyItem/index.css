@@ -1,0 +1,27 @@
+/* Write your CSS code here */
+.heading {
+  color: #00e7ff;
+  font-size: 45px;
+}
+.name {
+  font-size: 18px;
+  color: #ffffff;
+  font-weight: bold;
+}
+.logo-image {
+  height: 40px;
+  width: 40px;
+  border-radius: 20px;
+}
+.logo-container {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  margin: 15px;
+}
+.flex-container {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-around;
+}

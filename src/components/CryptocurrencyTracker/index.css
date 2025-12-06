@@ -1,0 +1,23 @@
+/* Write your CSS here */
+.background-color {
+  background-color: #000000;
+  min-height: 100vh;
+  padding: 30px;
+  background-size: cover;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+.heading {
+  color: #00e7ff;
+  font-size: 45px;
+}
+.main-image {
+  height: 40vh;
+}
+.main-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
